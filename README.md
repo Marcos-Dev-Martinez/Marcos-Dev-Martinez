@@ -22,7 +22,7 @@ Soy desarrollador web y de apps en Valencia, y estudio 1.º de Sistemas Microinf
 
 Los ejercicios de clase se me quedaban cortos, así que le pedí a Claude estos generadores para practicar más. Son gratis y corrigen al momento:
 
-[IPv4 y subnetting](https://marcosmartinezdev.com/generadores/ipv4/) · [VLSM](https://marcosmartinezdev.com/generadores/vlsm/) · [IPv6](https://marcosmartinezdev.com/generadores/ipv6/) · [SQL](https://marcosmartinezdev.com/generadores/sql/)
+[IPv4 y subnetting](https://marcosmartinezdev.com/generadores/ipv4/) · [VLSM](https://marcosmartinezdev.com/generadores/vlsm/) · [IPv6](https://marcosmartinezdev.com/generadores/ipv6/) · [SQL](https://marcosmartinezdev.com/generadores/sql/) · [Averías de red](https://marcosmartinezdev.com/generadores/averias/)
 
 ## Con qué trabajo
 
@@ -37,4 +37,4 @@ En mis proyectos participa Claude, y en mi web cuento qué hizo cada uno. La IA 
 
 Busco una empresa para las prácticas en la que aprender sistemas, redes y soporte, y estoy abierto a colaboraciones.
 
-[Mi web](https://marcosmartinezdev.com) · [LinkedIn](https://www.linkedin.com/in/marcos-dev-martinez) · [marcos.dev.martinez@gmail.com](mailto:marcos.dev.martinez@gmail.com)
+[Mi web](https://marcosmartinezdev.com) · [LinkedIn](https://www.linkedin.com/in/marcos-martinez-dev) · [marcos.dev.martinez@gmail.com](mailto:marcos.dev.martinez@gmail.com)
